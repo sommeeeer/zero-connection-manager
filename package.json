@@ -1,0 +1,21 @@
+{
+  "name": "zero-connection-manager",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@openauthjs/openauth": "^0.4.3",
+    "@rocicorp/zero": "^0.25.9",
+    "@sentry/tanstackstart-react": "^10.34.0",
+    "@tanstack/react-query": "^5.90.17",
+    "@tanstack/react-router": "^1.150.0",
+    "@tanstack/react-start": "^1.150.0",
+    "@types/react": "^19.2.8",
+    "iron-session": "^8.0.4",
+    "react": "^19.2.3"
+  }
+}
